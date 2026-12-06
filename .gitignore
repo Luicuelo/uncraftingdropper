@@ -1,1 +1,36 @@
 .gitattributes
+
+## Working copy only (never committed)
+/bin
+/build
+/out
+/.gradle
+/run
+/libs
+/libMods
+/Old
+/.settings
+/.classpath
+/.project
+/gradle
+/.externalToolBuilders
+/README.txt
+/TODO.txt
+/images/*.png
+/images/*.PNG
+*.zip
+*.log
+
+## idea: only the shared project files
+/.idea/*
+!/.idea/libraries
+!/.idea/runConfigurations
+!/.idea/modules
+!/.idea/dictionaries
+!/.idea/inspectionProfiles
+!/.idea/1.12-UncraftingDropper.iml
+!/.idea/misc.xml
+!/.idea/compiler.xml
+!/.idea/encodings.xml
+!/.idea/jarRepositories.xml
+/.idea/workspace.xml

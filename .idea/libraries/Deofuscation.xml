@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Deofuscation">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/Deofuscation/jsr305-3.0.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/Deofuscation/legacydev-0.2.3.1-fatjar.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/Deofuscation/client-extra.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/Deofuscation/javax.annotation-1.0.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/Deofuscation/javax.annotation-1.0.0.jar!/" />
+    </SOURCES>
+  </library>
+</component>

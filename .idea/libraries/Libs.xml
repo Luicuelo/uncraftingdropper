@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Libs">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12-recomp.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/jei_1.12.2-4.16.1.1013-api.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/libs/jei_1.12.2-4.16.1.1013-api.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

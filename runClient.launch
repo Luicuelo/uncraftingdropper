@@ -13,7 +13,7 @@
         <mapEntry key="MCP_MAPPINGS" value="snapshot_20171003-1.12"/>
         <mapEntry key="MCP_TO_SRG" value="D:\Luis\Minecraft\1.12-UncraftingDropper\build\createSrgToMcp\output.srg"/>
         <mapEntry key="MC_VERSION" value="1.12.2"/>
-        <mapEntry key="MOD_CLASSES" value="D:\Luis\Minecraft\1.12-UncraftingDropper\bin\main;D:\Luis\Minecraft\1.12-Uncraftingdropper\bin\main"/>
+        <mapEntry key="MOD_CLASSES" value="D:\Luis\Minecraft\1.12-UncraftingDropper\bin\main"/>
         <mapEntry key="assetDirectory" value="D:\Luis\Entorno\Eclipse\GradleCache\caches\forge_gradle\assets"/>
         <mapEntry key="assetIndex" value="1.12"/>
         <mapEntry key="mainClass" value="net.minecraft.launchwrapper.Launch"/>

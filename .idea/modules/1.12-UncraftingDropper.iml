@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module version="4">
+  <component name="AdditionalModuleElements">
+    <content url="file://$MODULE_DIR$/../.." dumb="true">
+      <sourceFolder url="file://$MODULE_DIR$/../../src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/../../src/main/resources" type="java-resource" />
+      <excludeFolder url="file://$MODULE_DIR$/../../.externalToolBuilders" />
+      <excludeFolder url="file://$MODULE_DIR$/.." />
+      <excludeFolder url="file://$MODULE_DIR$/../../.settings" />
+      <excludeFolder url="file://$MODULE_DIR$/../../Old" />
+      <excludeFolder url="file://$MODULE_DIR$/../../bin" />
+      <excludeFolder url="file://$MODULE_DIR$/../../gradle" />
+      <excludeFolder url="file://$MODULE_DIR$/../../images" />
+      <excludeFolder url="file://$MODULE_DIR$/../../run" />
+      <excludeFolder url="file://$MODULE_DIR$/../../libMods" />
+      <excludeFolder url="file://$MODULE_DIR$/../../libs" />
+    </content>
+  </component>
+  <component name="FacetManager">
+    <facet type="minecraft" name="Minecraft">
+      <configuration>
+        <autoDetectTypes>
+          <platformType>FORGE</platformType>
+          <platformType>MCP</platformType>
+        </autoDetectTypes>
+        <projectReimportVersion>1</projectReimportVersion>
+      </configuration>
+    </facet>
+  </component>
+  <component name="McpModuleSettings">
+    <option name="mappingFile" value="D:\Luis\Minecraft\1.12-UncraftingDropper\build\createMcpToSrg\output.tsrg" />
+    <option name="mcpVersion" value="snapshot_20171003-1.12" />
+    <option name="minecraftVersion" value="1.12.2" />
+    <option name="platformVersion" value="14.23.5.2860" />
+    <option name="srgType" value="TSRG" />
+  </component>
+</module>

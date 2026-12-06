@@ -1,3 +1,20 @@
+// Apply Java plugin if not already applied by ForgeGradle
+apply plugin: 'java'
+
+sourceSets {
+    main {
+        output.resourcesDir = output.classesDirs[0]
+    }
+}
+
+task showDirs {
+    doLast {
+        println "Classes dir: ${sourceSets.main.output.classesDirs[0]}"
+        println "Resources dir: ${sourceSets.main.output.resourcesDir}"
+    }
+}
+
+
 buildscript {
     repositories {
         maven { url = 'https://maven.minecraftforge.net/' }
@@ -13,11 +30,47 @@ apply plugin: 'net.minecraftforge.gradle'
 apply plugin: 'eclipse'
 apply plugin: 'maven-publish'
 
-version = '0.1'
+repositories {
+    //maven { url = 'https://mvnrepository.com' } // Additional repository
+    maven { url = 'https://maven.blamejared.com' } // Additional repository
+    maven { url = 'https://maven.minecraftforge.net/' }
+    mavenCentral()
+}
+
+
+import java.util.regex.Pattern
+// Function to extract the MOD_VERSION from LibMisc.java
+def getVersionFromLibMisc() {
+    def libMiscFile = new File(projectDir, 'src/main/java/es/luiscuesta/uncraftingdropper/common/libs/LibMisc.java')
+    if (!libMiscFile.exists()) {
+        throw new GradleException("LibMisc.java not found at: ${libMiscFile.absolutePath}")
+    }
+
+    def versionPattern = Pattern.compile('MOD_VERSION = "(.*?)";')
+    def modVersion = null // Variable to store the version
+
+    libMiscFile.eachLine { line ->
+        def matcher = versionPattern.matcher(line)
+        if (matcher.find()) {
+            modVersion = matcher.group(1)
+        }
+    }
+
+    if (modVersion == null) {
+        throw new GradleException("MOD_VERSION not found in LibMisc.java")
+    }
+
+    return modVersion
+}
+
+// Dynamically set the version
+version = getVersionFromLibMisc()
+
 group = 'es.luiscuesta.uncraftingdropper' // http://maven.apache.org/guides/mini/guide-naming-conventions.html
 archivesBaseName = 'uncraftingdropper'
 
 sourceCompatibility = targetCompatibility = compileJava.sourceCompatibility = compileJava.targetCompatibility = '1.8' // Need this here so eclipse task generates correctly.
+
 
 minecraft {
     // The mappings can be changed at any time, and must be in the following format.
@@ -61,6 +114,11 @@ dependencies {
     // that the dep is a ForgeGradle 'patcher' dependency. And it's patches will be applied.
     // The userdev artifact is a special name and will get all sorts of transformations applied to it.
     minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2860'
+        
+        // Dependencia de JEI
+    implementation   'mezz.jei:jei_1.12.2:4.16.1.1013:api' // Asegúrate de usar la versión correcta para tu versión de Minecraft
+    runtimeOnly   'mezz.jei:jei_1.12.2:4.16.1.1013' // Descarga las fuentes de JEI
+
 
     // You may put jars on which you depend on in ./libs or you may define them like so..
     // compile "some.group:artifact:version:classifier"

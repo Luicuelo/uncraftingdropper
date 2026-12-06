@@ -1,0 +1,59 @@
+<component name="libraryTable">
+  <library name="Jars">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/akka-actor_2.11-2.3.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/asm-all-5.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/authlib-1.5.25.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/codecjorbis-20101023.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/codecwav-20101023.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/commons-codec-1.10.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/commons-compress-1.8.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/commons-io-2.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/commons-lang3-3.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/commons-logging-1.1.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/config-1.2.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/fastutil-7.1.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/gson-2.8.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/guava-21.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/httpclient-4.3.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/httpcore-4.3.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/icu4j-core-mojang-51.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/java-objc-bridge-1.0.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/jinput-2.0.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/jline-3.5.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/jna-4.4.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/jopt-simple-5.0.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/jutils-1.0.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/launchwrapper-1.12.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/libraryjavasound-20101123.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/librarylwjglopenal-20100824.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/log4j-api-2.15.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/log4j-core-2.15.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/lwjgl_util-2.9.4-nightly-20150209.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/lwjgl-2.9.4-nightly-20150209.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/lwjgl-platform-2.9.4-nightly-20150209-natives-windows.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/lzma-0.0.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/maven-artifact-3.5.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/netty-all-4.1.9.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/oshi-core-1.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/patchy-1.3.9.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/platform-3.4.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/realms-1.10.22.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/scala-actors-migration_2.11-1.1.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/scala-compiler-2.11.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/scala-continuations-library_2.11-1.0.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/scala-continuations-plugin_2.11.1-1.0.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/scala-library-2.11.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/scala-parser-combinators_2.11-1.0.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/scala-reflect-2.11.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/scala-swing_2.11-1.0.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/scala-xml_2.11-1.0.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/soundsystem-20120107.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/text2speech-1.10.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/trove4j-3.0.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Libraries12Flat/vecmath-1.5.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
