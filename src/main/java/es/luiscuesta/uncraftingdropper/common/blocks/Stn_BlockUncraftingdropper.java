@@ -16,36 +16,30 @@ import java.util.List;
 
 public class Stn_BlockUncraftingdropper extends BlockUncraftingdropper {
 
-	 private static int  TIER=1;
-	 public Stn_BlockUncraftingdropper() {
-        		  
-		  super(LibBlockNames.UNCRAFTINGDROPPER, Material.ROCK);
-		  setHardness(3.0F);
-		  setResistance(8.0f);
+    private static final int TIER = 1;
+    private static final String textFormating = TextFormatting.DARK_GRAY + "Basic Uncrafting";
+
+
+    public Stn_BlockUncraftingdropper() {
+
+        super(LibBlockNames.UNCRAFTINGDROPPER, Material.ROCK);
+        setHardness(3.0F);
+        setResistance(8.0f);
     }
-	 
-    public  int  getTier() {
-    	return TIER;
+
+    @Override
+    protected String getTextFormating() {
+        return textFormating;
     }
-    
+
+    public int getTier() {
+        return TIER;
+    }
+
     @Override
     public Color getColour() {
         // Gray color for stone
         return new Color(128, 128, 128);
-    }
-    
-    @Override
-    public void addInformation(@Nonnull ItemStack stack, @Nullable World worldIn, @Nonnull List<String> tooltip, @Nonnull ITooltipFlag flagIn) {
-        super.addInformation(stack, worldIn, tooltip, flagIn);
-        
-        String processing="Processing Time: "+UncraftHelper.getProcessingTicks(TIER)+" ticks";
-        String chance=UncraftHelper.getLossChance(TIER)+"% chance of item loss";
-        String book=UncraftHelper.getBookProbability(TIER) + "% book recovery chance";
-        
-        tooltip.add(TextFormatting.DARK_GRAY + "Basic Uncrafting");
-        tooltip.add(TextFormatting.GRAY + processing);
-        tooltip.add(TextFormatting.RED + chance);
-        tooltip.add(TextFormatting.BLUE + book);
     }
 
 }

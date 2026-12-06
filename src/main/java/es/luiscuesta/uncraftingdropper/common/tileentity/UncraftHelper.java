@@ -116,6 +116,7 @@ public class UncraftHelper {
 	 * @param stack The ItemStack to generate a key for
 	 * @return String representation of the ItemStack as a key
 	 */
+	/*
 	public static String getKey(ItemStack stack) {
 		NBTTagCompound nbtTag = new NBTTagCompound();
 		stack.writeToNBT(nbtTag);
@@ -130,6 +131,13 @@ public class UncraftHelper {
 		if (nbtTag.hasKey("Damage")) {
 			nbtTag.setInteger("Damage", 0);
 		}
+		return nbtTag.toString();
+	}*/
+
+	public static String getKey(ItemStack stack) {
+		NBTTagCompound nbtTag = new NBTTagCompound();
+		nbtTag.setString("id", stack.getItem().getRegistryName().toString());
+		nbtTag.setInteger("Count", 1);
 		return nbtTag.toString();
 	}
 
@@ -307,7 +315,7 @@ public class UncraftHelper {
 					// Add the recipe to the cache
 					customRecipesKeys.add(inputStack);
 					recipeCache.put(key, components);
-					System.out.println("Added custom recipe: " + key);
+					System.out.println("-Added custom recipe: " + key);
 				}
 			}
 		} catch (IOException e) {

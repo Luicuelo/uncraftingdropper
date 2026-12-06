@@ -51,8 +51,8 @@ public class TileEntityUncraftingdropper extends TileEntityBase implements ITick
 		return inventory.getStackCopy();
 	}
 
-	public void insertItem(int slot, @Nonnull ItemStack stack, boolean simulate) {
-		 inventory.insertItem(slot, stack, simulate);
+	public ItemStack insertItem(int slot, @Nonnull ItemStack stack, boolean simulate) {
+		 return inventory.insertItem(slot, stack, simulate);
 	}
 
 	public boolean currentComponentsIfEmpty() {
@@ -428,12 +428,16 @@ public class TileEntityUncraftingdropper extends TileEntityBase implements ITick
 
 		} else {
 
+			// discard components that were already dispensed (quantity 0 is added on
+			// purpose when consumeItem is enabled) so the list always moves forward
+			dropEmptyComponents();
+			if (currentComponents.isEmpty()) {
+				inventory.empty(); // the item has been fully uncrafted
+				return;
+			}
+
 			ItemStack itemStack = currentComponents.get(0);
-			if (itemStack == null || itemStack.isEmpty())
-				return;
 			int quantity = itemStack.getCount();
-			if (quantity == 0)
-				return;
 
 			// inventory.logMessage("We are going to dispense an
 			// item:"+itemStackCopy.getDisplayName());
@@ -449,6 +453,19 @@ public class TileEntityUncraftingdropper extends TileEntityBase implements ITick
 					inventory.empty(); // remove the item is already uncrafted
 				}
 			}
+		}
+	}
+
+	/**
+	 * Removes the pending components that are empty or have no quantity left, so
+	 * the next one becomes the head of the list instead of blocking the process.
+	 */
+	private void dropEmptyComponents() {
+		while (!currentComponents.isEmpty()) {
+			ItemStack component = currentComponents.get(0);
+			if (component != null && !component.isEmpty() && component.getCount() > 0)
+				break;
+			currentComponents.remove(0);
 		}
 	}
 

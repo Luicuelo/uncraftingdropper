@@ -10,6 +10,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.particle.Particle;
 import net.minecraft.client.renderer.BufferBuilder;
 import net.minecraft.client.renderer.GlStateManager;
+import net.minecraft.client.renderer.OpenGlHelper;
 import net.minecraft.client.renderer.Tessellator;
 import net.minecraft.client.renderer.block.model.BakedQuad;
 import net.minecraft.client.renderer.block.model.IBakedModel;
@@ -121,14 +122,11 @@ public class TileEntityUncraftingdropperRenderer extends TileEntitySpecialRender
 	            rotation -= 360.0F; // Keep the rotation within 0-360 degrees
 	        }
 
-			// saves actual el lightmap
-			int lastBrightnessX = GL11.glGetInteger(GL11.GL_LIGHT0);
-			int lastBrightnessY = GL11.glGetInteger(GL11.GL_LIGHT1);
-			// forces max lightmap
-			net.minecraft.client.renderer.OpenGlHelper.setLightmapTextureCoords(
-					//net.minecraft.client.renderer.OpenGlHelper.lightmapTexUnit, 240f, 240f
-					net.minecraft.client.renderer.OpenGlHelper.lightmapTexUnit, 200f, 200f
-			);
+			// saves the lightmap this item has to be drawn with
+			float lastBrightnessX = OpenGlHelper.lastBrightnessX;
+			float lastBrightnessY = OpenGlHelper.lastBrightnessY;
+			// forces a brighter lightmap so the item is visible in the dark
+			OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, 200f, 200f);
 
 			GlStateManager.enableLighting();
 			net.minecraft.client.renderer.RenderHelper.enableStandardItemLighting();
@@ -138,9 +136,8 @@ public class TileEntityUncraftingdropperRenderer extends TileEntitySpecialRender
 			net.minecraft.client.renderer.RenderHelper.disableStandardItemLighting();
 			GlStateManager.disableLighting();
 
-			// restores actual
-			net.minecraft.client.renderer.OpenGlHelper.setLightmapTextureCoords(
-					net.minecraft.client.renderer.OpenGlHelper.lightmapTexUnit, lastBrightnessX, lastBrightnessY);
+			// restores the previous lightmap
+			OpenGlHelper.setLightmapTextureCoords(OpenGlHelper.lightmapTexUnit, lastBrightnessX, lastBrightnessY);
 
 	        World world = te.getWorld();
 	        if(world.isRemote)

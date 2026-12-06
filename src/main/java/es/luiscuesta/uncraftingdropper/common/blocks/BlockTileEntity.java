@@ -34,9 +34,6 @@ public abstract  class BlockTileEntity<T extends TileEntity> extends Block {
     private final String baseName;
     private final ResourceLocation resourceLocation;
     private boolean preserveTileEntity;
-    
-    
-   
 
 	//private static final Map<IRegistryDelegate<Block>, IStateMapper> customStateMappers = ReflectionHelper.getPrivateValue(ModelLoader.class, null, "customStateMappers");
 	//private static final DefaultStateMapper fallbackMapper = new DefaultStateMapper();
